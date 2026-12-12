@@ -6,12 +6,19 @@
 \section*{What was done}
 \begin{itemize}
   \item \textbf{Rep 1} (level 2). A telescoping sum of fractions. Solved alone.
-  \item \textbf{Rep 2} (level 4.5). A telescoping sum of arctangents. Solved after one nudge.
-  \item \textbf{Rep 3} (level 4). A sum that needs a factoring first. Open.
+  \item \textbf{Rep 2} (level 4.5). A telescoping sum of arctangents. \emph{Not solved}: the key idea was given.
+  \item \textbf{Rep 3} (level 4). A sum that needs a factoring first. Skipped.
   \item \textbf{Rep 4} (level 2). Pigeonhole. Model proof read, problem waiting.
 \end{itemize}
 
-\paragraph{Level for the day.} Levels are estimates on the AoPS scale, where Putnam A1 and B1 sit at about $7$. Hardest solved alone: $2$. Hardest solved with a nudge: $4.5$. Working level: about $4$, on telescoping only.
+\paragraph{Level for the day.} Levels are estimates on the AoPS scale, where Putnam A1 and B1 sit at about $7$. Hardest solved alone: $2$. Solved with a fair nudge: none. Working level: about $3$, on telescoping only. Nothing above level $2$ was solved without help, and both harder problems count as misses.
+
+\paragraph{What went wrong, plainly.}
+\begin{itemize}
+  \item Rep 2: the first attempt used a three-angle tangent formula that was misremembered and led nowhere. The hint then supplied the whole idea: split each term with the $\tan(A - B)$ formula. Choosing $A$ and $B$ after that is the easy part.
+  \item Rep 2 write-up: no range check, and $\arctan(\infty)$ in place of a limit. The range of $\arctan$ was also misremembered as $0$ to $\pi$.
+  \item Rep 3: tried a trig formula on a sum with no trig in it, then stopped without trying to factor the denominator.
+\end{itemize}
 
 \section*{Rep 1: telescoping fractions}
 \begin{problem}
@@ -67,15 +74,23 @@ Each range is an interval on which the original function takes every value exact
 
 \paragraph{Also met.} $\binom{n}{k} = \dfrac{n!}{k!\,(n-k)!}$, read ``$n$ choose $k$''. For example $\binom{3}{1} = 3$.
 
-\section*{Rep 3: open}
+\section*{Rep 3: skipped}
 \begin{problem}
 Evaluate
 \[ \sum_{n=1}^{\infty} \frac{n}{n^4 + n^2 + 1}. \]
 \end{problem}
-\begin{hint}
-$n^4 + n^2 + 1 = (n^4 + 2n^2 + 1) - n^2$.
-\end{hint}
-No solution is written here yet.
+\begin{answer}
+$\dfrac12$.
+\end{answer}
+\begin{proof}
+Factor the denominator as a difference of squares:
+\[ n^4 + n^2 + 1 = (n^2 + 1)^2 - n^2 = (n^2 - n + 1)(n^2 + n + 1). \]
+The two factors differ by $2n$, so
+\[ \frac{n}{n^4 + n^2 + 1} = \frac12\left(\frac{1}{n^2 - n + 1} - \frac{1}{n^2 + n + 1}\right). \]
+Let $f(n) = n^2 - n + 1$. Then $f(n+1) = n^2 + n + 1$, so the $n$th term is $\frac12\left(\frac{1}{f(n)} - \frac{1}{f(n+1)}\right)$. The partial sums telescope:
+\[ S_N = \frac12\left(\frac{1}{f(1)} - \frac{1}{f(N+1)}\right) = \frac12\left(1 - \frac{1}{N^2 + N + 1}\right). \]
+As $N \to \infty$ this tends to $\frac12$.
+\end{proof}
 
 \section*{Rep 4: pigeonhole, waiting}
 \paragraph{Refresher.} If more than $k$ objects go into $k$ boxes, some box holds at least two objects.

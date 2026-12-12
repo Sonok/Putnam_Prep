@@ -6,11 +6,11 @@
 
 ## Estimated level
 
-**About 4**, from one day of evidence. Goal: 7 by December 2027.
+**About 3**, from one day of evidence. Goal: 7 by December 2027.
 
 | Date | Evidence | Level after |
 |---|---|---|
-| 2026-12-12 | Level 2 fraction sum solved alone in one line. Level 4.5 arctan sum solved after one nudge, split found alone. Level 4 sum with a hidden factoring left open. See `reps/2026-12-12.pdf`. | about 4 |
+| 2026-12-12 | Level 2 fraction sum solved alone in one line. Level 4.5 arctan sum: not solved, the key idea (split each term with the tan(A − B) formula) was given; only the choice of A and B was found alone. Level 4 sum with a hidden factoring: skipped. Proven alone: 2. Not solved: 4 and 4.5. See `reps/2026-12-12.pdf`. | about 3 |
 
 ## Tests filed here
 

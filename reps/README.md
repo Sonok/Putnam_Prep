@@ -10,13 +10,15 @@ Every problem gets an estimated level on the [AoPS competition ratings](https://
 
 Each day gets two numbers:
 
-- **Alone:** the hardest level solved with no help.
-- **With a nudge:** the hardest level solved after one small hint.
+- **Alone:** the hardest level solved with no help. This is the number that counts.
+- **With a nudge:** the hardest level solved after a hint that did *not* contain the key idea.
 
-The day's **working level** sits between the two. It is one day's reading, not a verdict. The trend over many days is what counts. **Goal: about 7 by December 2027.**
+Grading is strict. If the hint gave away the key idea, the problem counts as **not solved**, whatever was finished afterwards. Skipped and abandoned problems count as not solved. Gaps in the write-up are listed, not waved through.
+
+The day's **working level** is where problems get solved alone, not where they get attempted. The trend over many days is what counts. **Goal: about 7 by December 2027.**
 
 ## Log
 
 | Date | Topics | Reps | Alone | With a nudge | Working level | Still open |
 |---|---|---|---|---|---|---|
-| [2026-12-12](2026-12-12.pdf) | Telescoping sums, inverse trig ranges, pigeonhole | 2 solved | 2 | 4.5 | about 4 | Rep 3 (level 4), Rep 4 (level 2) |
+| [2026-12-12](2026-12-12.pdf) | Telescoping sums, inverse trig ranges, pigeonhole | 1 solved, 1 key idea given, 1 skipped | 2 | none | about 3 | Rep 4 (level 2) |

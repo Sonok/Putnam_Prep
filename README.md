@@ -50,7 +50,7 @@ Numbered by return: the lower the number, the more early Putnam problems it deci
 | `10_factoring_and_identities` | not measured yet | | |
 | `11_inequalities` | not measured yet | | |
 | `12_polynomial_roots` | not measured yet | | |
-| `13_telescoping_and_recursion` | about 4 (1 day of evidence) | | |
+| `13_telescoping_and_recursion` | about 3 (1 day of evidence) | | |
 | `14_symmetry_and_substitution` | not measured yet | | |
 | `15_bounding_and_limits` | not measured yet | | |
 | `16_linear_algebra` | not measured yet | | |
