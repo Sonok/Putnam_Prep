@@ -36,24 +36,26 @@ The aim at each level is to feel solid before moving up, not to get through the 
 
 Numbered by return: the lower the number, the more early Putnam problems it decides.
 
-| Folder | At 6? | Tests done |
-|---|---|---|
-| `01_small_cases` | | |
-| `02_induction` | | |
-| `03_contradiction` | | |
-| `04_pigeonhole` | | |
-| `05_extremal` | | |
-| `06_invariants` | | |
-| `07_construction` | | |
-| `08_bijection` | | |
-| `09_modular_arithmetic` | | |
-| `10_factoring_and_identities` | | |
-| `11_inequalities` | | |
-| `12_polynomial_roots` | | |
-| `13_telescoping_and_recursion` | | |
-| `14_symmetry_and_substitution` | | |
-| `15_bounding_and_limits` | | |
-| `16_linear_algebra` | | |
+| Folder | Est. level | At 6? | Tests done |
+|---|---|---|---|
+| `01_small_cases` | not measured yet | | |
+| `02_induction` | not measured yet | | |
+| `03_contradiction` | not measured yet | | |
+| `04_pigeonhole` | not measured yet | | |
+| `05_extremal` | not measured yet | | |
+| `06_invariants` | not measured yet | | |
+| `07_construction` | not measured yet | | |
+| `08_bijection` | not measured yet | | |
+| `09_modular_arithmetic` | not measured yet | | |
+| `10_factoring_and_identities` | not measured yet | | |
+| `11_inequalities` | not measured yet | | |
+| `12_polynomial_roots` | not measured yet | | |
+| `13_telescoping_and_recursion` | about 4 (1 day of evidence) | | |
+| `14_symmetry_and_substitution` | not measured yet | | |
+| `15_bounding_and_limits` | not measured yet | | |
+| `16_linear_algebra` | not measured yet | | |
+
+**Est. level** is my running estimate of the AoPS level you can solve and write up on your own with that technique. It moves only on evidence from tests and reps, and it says how much evidence is behind it. **Goal: about 7 across the board by December 2027.**
 
 Each folder's `README.md` says what the technique is and when to reach for it, and logs the tests filed there.
 
