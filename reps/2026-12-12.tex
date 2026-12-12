@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\usepackage{../putnamprep}
+\begin{document}
+\sessiontitle{Reps: 12 December 2026}{Telescoping sums \quad$\cdot$\quad inverse trig ranges \quad$\cdot$\quad pigeonhole (waiting)}
+
+\section*{What was done}
+\begin{itemize}
+  \item \textbf{Rep 1.} A telescoping sum of fractions. Solved.
+  \item \textbf{Rep 2.} A telescoping sum of arctangents. Solved.
+  \item \textbf{Rep 3.} A sum that needs a factoring first. Open.
+  \item \textbf{Rep 4.} Pigeonhole. Model proof read, problem waiting.
+\end{itemize}
+
+\section*{Rep 1: telescoping fractions}
+\begin{problem}
+Find a closed form for
+\[ S(n) = \frac{1}{1 \cdot 2} + \frac{1}{2 \cdot 3} + \dots + \frac{1}{n(n+1)}. \]
+\end{problem}
+\begin{answer}
+$S(n) = \dfrac{n}{n+1}$.
+\end{answer}
+\begin{proof}
+For every $k \ge 1$,
+\[ \frac{1}{k(k+1)} = \frac{1}{k} - \frac{1}{k+1}. \]
+So
+\[ S(n) = \Bigl(1 - \frac12\Bigr) + \Bigl(\frac12 - \frac13\Bigr) + \dots + \Bigl(\frac1n - \frac1{n+1}\Bigr). \]
+Every term except the first and the last cancels. Hence
+\[ S(n) = 1 - \frac{1}{n+1} = \frac{n}{n+1}. \qedhere \]
+\end{proof}
+
+\section*{Rep 2: telescoping arctangents}
+\begin{problem}
+Evaluate
+\[ \sum_{n=1}^{\infty} \arctan\frac{1}{n^2 + n + 1}. \]
+\end{problem}
+\begin{answer}
+$\dfrac{\pi}{4}$.
+\end{answer}
+\begin{proof}
+Fix $n \ge 1$. Let $A = \arctan(n+1)$ and $B = \arctan n$. By the subtraction formula,
+\[ \tan(A - B) = \frac{\tan A - \tan B}{1 + \tan A \tan B} = \frac{(n+1) - n}{1 + n(n+1)} = \frac{1}{n^2 + n + 1}. \]
+Since $0 < n < n+1$, we have $0 < B < A < \frac{\pi}{2}$. So $A - B$ lies in $\bigl(0, \frac{\pi}{2}\bigr)$, which is inside the range of $\arctan$. Therefore
+\[ \arctan\frac{1}{n^2+n+1} = \arctan(n+1) - \arctan n. \]
+The partial sums telescope:
+\[ S_N = \sum_{n=1}^{N} \bigl(\arctan(n+1) - \arctan n\bigr) = \arctan(N+1) - \arctan 1. \]
+As $N \to \infty$, $\arctan(N+1) \to \frac{\pi}{2}$. So the sum is $\frac{\pi}{2} - \frac{\pi}{4} = \frac{\pi}{4}$.
+\end{proof}
+
+\paragraph{Write-up habits from this one.}
+\begin{itemize}
+  \item From $\tan x = t$ you may conclude $x = \arctan t$ only when $x$ is in $\bigl(-\frac{\pi}{2}, \frac{\pi}{2}\bigr)$. Say so in one sentence.
+  \item Do not write $\arctan(\infty)$. Write the partial sum $S_N$ and take a limit.
+\end{itemize}
+
+\section*{Refresher: inverse trig ranges}
+\begin{center}
+\begin{tabular}{lll}
+Function & Domain & Range \\ \hline
+$\arcsin$ & $[-1, 1]$ & $\bigl[-\frac{\pi}{2}, \frac{\pi}{2}\bigr]$ \\[2pt]
+$\arccos$ & $[-1, 1]$ & $[0, \pi]$ \\[2pt]
+$\arctan$ & all reals & $\bigl(-\frac{\pi}{2}, \frac{\pi}{2}\bigr)$
+\end{tabular}
+\end{center}
+Each range is an interval on which the original function takes every value exactly once. A consequence: $\arcsin x + \arccos x = \frac{\pi}{2}$ for every $x$ in $[-1, 1]$.
+
+\paragraph{Also met.} $\binom{n}{k} = \dfrac{n!}{k!\,(n-k)!}$, read ``$n$ choose $k$''. For example $\binom{3}{1} = 3$.
+
+\section*{Rep 3: open}
+\begin{problem}
+Evaluate
+\[ \sum_{n=1}^{\infty} \frac{n}{n^4 + n^2 + 1}. \]
+\end{problem}
+\begin{hint}
+$n^4 + n^2 + 1 = (n^4 + 2n^2 + 1) - n^2$.
+\end{hint}
+No solution is written here yet.
+
+\section*{Rep 4: pigeonhole, waiting}
+\paragraph{Refresher.} If more than $k$ objects go into $k$ boxes, some box holds at least two objects.
+
+\begin{claim}
+Among any $5$ points in a unit square, two are at distance at most $\frac{\sqrt2}{2}$.
+\end{claim}
+\begin{proof}
+Cut the square into four squares of side $\frac12$. There are $5$ points and $4$ small squares, so two of the points lie in the same small square. Two points in a square of side $\frac12$ are at most its diagonal apart, and the diagonal is $\frac{\sqrt2}{2}$.
+\end{proof}
+Every pigeonhole proof has this shape: name the boxes, count, then say what sharing a box gives.
+
+\begin{problem}
+Show that among any $6$ integers, there are two whose difference is divisible by $5$.
+\end{problem}
+\end{document}

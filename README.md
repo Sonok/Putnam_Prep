@@ -59,6 +59,7 @@ Each folder's `README.md` says what the technique is and when to reach for it, a
 
 ## Layout
 
+- `reps/` holds the log of short, ungraded practice reps, one file per day worked.
 - `tests/` holds tests waiting to be taken, with their lessons. Five are ready: `test_001` and `test_002` at level 4.5, then `test_003` to `test_005` at level 6.
 - `techniques/` holds one folder per technique.
 - `archive/` holds the earlier session-based material. Nothing was deleted.
