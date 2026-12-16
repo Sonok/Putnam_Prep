@@ -22,3 +22,4 @@ The day's **working level** is where problems get solved alone, not where they g
 | Date | Topics | Reps | Alone | With a nudge | Working level | Still open |
 |---|---|---|---|---|---|---|
 | [2026-12-12](2026-12-12.pdf) | Telescoping sums, inverse trig ranges, pigeonhole | 1 solved, 1 key idea given, 1 skipped | 2 | none | about 3 | Rep 4 (level 2) |
+| [2026-12-15](2026-12-15.pdf) | Probability, linear algebra, calculus | 8 main, answer-only: 5 right, 1 half right, 2 wrong | 2.5 (no proof) | none | about 2 | Rep 4 of 2026-12-12 (level 2) |

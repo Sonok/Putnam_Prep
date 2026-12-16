@@ -46,14 +46,14 @@ Numbered by return: the lower the number, the more early Putnam problems it deci
 | `06_invariants` | not measured yet | | |
 | `07_construction` | not measured yet | | |
 | `08_bijection` | not measured yet | | |
-| `09_modular_arithmetic` | not measured yet | | |
+| `09_modular_arithmetic` | about 2 (2 questions, answers only) | | |
 | `10_factoring_and_identities` | not measured yet | | |
 | `11_inequalities` | not measured yet | | |
 | `12_polynomial_roots` | not measured yet | | |
 | `13_telescoping_and_recursion` | about 3 (1 day of evidence) | | |
 | `14_symmetry_and_substitution` | not measured yet | | |
 | `15_bounding_and_limits` | not measured yet | | |
-| `16_linear_algebra` | not measured yet | | |
+| `16_linear_algebra` | about 2 (1 question, answer only) | | |
 
 **Est. level** is my running estimate of the AoPS level you can solve and write up on your own with that technique. It moves only on evidence from tests and reps, and it says how much evidence is behind it. **Goal: about 7 across the board by December 2027.**
 
