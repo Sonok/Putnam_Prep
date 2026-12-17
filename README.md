@@ -34,7 +34,7 @@ The aim at each level is to feel solid before moving up, not to get through the 
 
 ## Techniques
 
-Numbered by return: the lower the number, the more early Putnam problems it decides.
+Numbered by return: the lower the number, the more early Putnam problems it decides. The numbering was a guess. A count over 144 real problems is in [`research/putnam_techniques.md`](research/putnam_techniques.md), with a study order that differs from it.
 
 | Folder | Est. level | At 6? | Tests done |
 |---|---|---|---|
