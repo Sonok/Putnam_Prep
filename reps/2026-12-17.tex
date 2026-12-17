@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage{../putnamprep}
+\begin{document}
+\sessiontitle{Reps: 17 December 2026}{Three Putnam problems \quad$\cdot$\quad one attempted: 1999 A2}
+
+\section*{What was done}
+Three problems from the Putnam, 1985 to 2000. One was attempted.
+\begin{center}
+\begin{tabular}{llll}
+Rep & Problem & Level & Result \\ \hline
+1 & 1985 A1, triples of sets & 4 & Skipped: seen before, not counted \\
+2 & 1994 B1, within 250 of 15 squares & 4 & Not attempted, still open \\
+3 & 1999 A2, sums of squares & 7 & \emph{Not solved}, $2/10$
+\end{tabular}
+\end{center}
+
+\paragraph{Level for the day.} Levels are estimates on the AoPS scale, where Putnam A1 and B1 sit at about $7$. Nothing was solved, alone or with a nudge. One problem is not enough to set a working level.
+
+\paragraph{What went wrong, plainly.}
+\begin{itemize}
+  \item Rep 3 stopped at the factor $q(x)$ with no real roots. Induction on the degree was not spotted. The book's proof was read before a second attempt.
+  \item The constant $c$ was ``some $c \ge 0$''. It has to be the minimum of $p$, or $p(x) - c$ may have no real zeros.
+  \item ``The function is concave, so the zero is a double root'' is wrong twice. A graph that touches zero from above is convex there. And convex does not give a double root: $x^2 + x$ is convex with a single root at $0$. The right reason is that a root of odd multiplicity is a sign change.
+  \item No reason was given for $q(x) \ge 0$.
+\end{itemize}
+
+\section*{Rep 2: still open}
+\setcounter{problem}{1}
+\begin{problem}[Putnam 1994 B1, level about 4]
+Find all positive integers that are within $250$ of exactly $15$ perfect squares.
+\end{problem}
+
+\section*{Rep 3: sums of squares (not solved)}
+\setcounter{problem}{2}
+\begin{problem}[Putnam 1999 A2, level about 7]
+Let $p(x)$ be a polynomial that is nonnegative for all real $x$. Prove that for some $k$, there are polynomials $f_1(x), \dots, f_k(x)$ such that
+\[ p(x) = (f_1(x))^2 + (f_2(x))^2 + \cdots + (f_k(x))^2. \]
+\end{problem}
+
+\paragraph{Result.} $2/10$. The partial solution subtracted a constant $c$ and pulled out the squared real factors, then got stuck on the factor with no real roots. The proof below was written afterwards and finishes that same approach.
+
+\begin{proof}
+We use strong induction on $\deg(p)$.
+
+\medskip
+\noindent\textbf{Base case.} If $p$ is a constant, then $p \ge 0$, so $p = (\sqrt{p})^2$.
+
+\medskip
+\noindent\textbf{Inductive step.} Say $\deg(p) \ge 1$, and that the claim is true for every nonnegative polynomial of smaller degree.
+
+\medskip
+\noindent\emph{Choosing $c$.} $\deg(p)$ must be even, since an odd degree means $p(x) \to -\infty$ as $x \to \infty$ or as $x \to -\infty$. The leading coefficient must be positive for the same reason. So $p(x) \to \infty$ in both directions, which means $p$ has a minimum value. Let $c$ be this minimum. Then $c \ge 0$, and $p(x) - c \ge 0$ for all $x \in \R$. Also, $p(x) - c$ has at least one real zero, at the point where the minimum is reached.
+
+\medskip
+\noindent\emph{The zeros have even multiplicity.} If a real zero $r$ had odd multiplicity, then $p(x) - c$ would change sign at $r$, so it would be negative on one side of $r$. This can't happen since $p(x) - c \ge 0$.
+
+\medskip
+\noindent\emph{Factoring.} So the real zeros can be paired up, and we can express
+\[ p(x) - c = (x - r_1)^2 (x - r_2)^2 \cdots (x - r_m)^2 \, q(x), \]
+where $m \ge 1$, the $r_i$ are real and may repeat, and $q(x)$ is a polynomial with no real roots. When $x$ is not one of the $r_i$, the squares are positive and $p(x) - c \ge 0$, so $q(x) \ge 0$. By continuity, $q(r_i) \ge 0$ too. Hence $q(x) \ge 0$ for all $x \in \R$.
+
+\medskip
+\noindent\emph{Using induction on $q$.} Since $m \ge 1$, we have $\deg(q) < \deg(p)$. So $q$ is a nonnegative polynomial of smaller degree, and by the inductive hypothesis
+\[ q(x) = (g_1(x))^2 + \cdots + (g_k(x))^2 \]
+for some polynomials $g_1, \dots, g_k$. Let $s(x) = (x - r_1)(x - r_2) \cdots (x - r_m)$. Then
+\[ p(x) = (s(x))^2 q(x) + c = (s(x) g_1(x))^2 + \cdots + (s(x) g_k(x))^2 + (\sqrt{c})^2, \]
+which is a sum of squares of polynomials.
+\end{proof}
+
+\paragraph{What to remember.} The leftover $q$ is a smaller version of the same problem. That is the signal to try induction.
+\end{document}

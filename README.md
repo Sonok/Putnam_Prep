@@ -39,7 +39,7 @@ Numbered by return: the lower the number, the more early Putnam problems it deci
 | Folder | Est. level | At 6? | Tests done |
 |---|---|---|---|
 | `01_small_cases` | not measured yet | | |
-| `02_induction` | not measured yet | | |
+| `02_induction` | not measured yet (1 miss at level 7) | | |
 | `03_contradiction` | not measured yet | | |
 | `04_pigeonhole` | not measured yet | | |
 | `05_extremal` | not measured yet | | |
@@ -49,7 +49,7 @@ Numbered by return: the lower the number, the more early Putnam problems it deci
 | `09_modular_arithmetic` | about 2 (2 questions, answers only) | | |
 | `10_factoring_and_identities` | not measured yet | | |
 | `11_inequalities` | not measured yet | | |
-| `12_polynomial_roots` | not measured yet | | |
+| `12_polynomial_roots` | not measured yet (1 miss at level 7) | | |
 | `13_telescoping_and_recursion` | about 3 (1 day of evidence) | | |
 | `14_symmetry_and_substitution` | not measured yet | | |
 | `15_bounding_and_limits` | not measured yet | | |
