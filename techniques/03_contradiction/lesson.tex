@@ -1,0 +1,189 @@
+\documentclass[11pt]{article}
+\usepackage{../../putnamprep}
+\usepackage{booktabs}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\parindent}{0pt}
+\begin{document}
+\sessiontitle{Lesson: Proof by Contradiction}{The method \quad$\cdot$\quad four worked examples \quad$\cdot$\quad four problems for you}
+
+\section*{1. The method}
+To prove a statement $P$:
+\begin{enumerate}\setlength{\itemsep}{2pt}
+  \item Assume $P$ is false.
+  \item Reason forward from that assumption until you reach something impossible.
+  \item Conclude that the assumption was wrong, so $P$ is true.
+\end{enumerate}
+
+The assumption is a gift. It is an extra fact you are allowed to use. A good contradiction proof uses it early and often.
+
+\paragraph{A tiny example.} \emph{There is no smallest positive rational number.}
+
+Suppose, for contradiction, that there is one, and call it $r$. Then $r/2$ is rational, positive, and smaller than $r$. This contradicts the choice of $r$. So there is no smallest positive rational number.
+
+\paragraph{How to write it.} Every contradiction proof has the same four parts.
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Part & Words to use \\ \midrule
+Open & ``Suppose, for contradiction, that \dots'' \\
+Name things & ``Let $r$ be \dots'' \quad Give the bad object a name. \\
+Clash & ``This contradicts \dots'' \quad Say exactly what it contradicts. \\
+Close & ``Hence \dots'' \quad Restate what was to be proved. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A grader looks for the third line. ``Contradiction!'' with no object is a gap. ``This contradicts the choice of $r$ as the smallest'' is a proof.
+
+\section*{2. Saying the opposite correctly}
+Step 1 is where most mistakes happen. You must assume the exact opposite, no more and no less.
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Statement & Its opposite \\ \midrule
+Every $x$ has property $A$ & Some $x$ does not have property $A$ \\
+Some $x$ has property $A$ & No $x$ has property $A$ \\
+$A$ and $B$ & Not $A$, or not $B$ \\
+$A$ or $B$ & Not $A$, and not $B$ \\
+If $A$, then $B$ & $A$ is true, and $B$ is false \\
+There are infinitely many & There are finitely many, so we can list them all \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Check yourself.} Write the opposite of each. Answers are at the end.
+\begin{enumerate}\renewcommand{\labelenumi}{(\alph{enumi})}\setlength{\itemsep}{2pt}
+  \item Every prime is odd.
+  \item At least one of $T$, $U$ is closed under multiplication.
+  \item If $n^2$ is even, then $n$ is even.
+  \item All points of the plane are the same colour.
+\end{enumerate}
+
+\section*{3. When to reach for it}
+\begin{itemize}\setlength{\itemsep}{2pt}
+  \item The claim is negative: ``no'', ``never'', ``cannot'', ``is irrational''.
+  \item The claim is ``infinitely many''. The opposite gives you a finite list to work with.
+  \item The claim is ``at least one of'' or ``all the same''. The opposite gives you two concrete things.
+  \item A direct proof gives you nothing to start from, and the opposite gives you an object to name.
+\end{itemize}
+
+\section*{4. Worked examples}
+
+\subsection*{Example 1 (level 1): an irrational number}
+\begin{problem}
+Prove that $\sqrt2$ is irrational.
+\end{problem}
+\begin{proof}
+Suppose, for contradiction, that $\sqrt2$ is rational. Write $\sqrt2 = p/q$, where $p$ and $q$ are positive integers with no common factor.
+
+Squaring gives $p^2 = 2q^2$. So $p^2$ is even, which means $p$ is even. Write $p = 2k$. Then $4k^2 = 2q^2$, so $q^2 = 2k^2$. So $q^2$ is even, which means $q$ is even.
+
+Now $p$ and $q$ are both even. This contradicts the choice of $p$ and $q$ with no common factor. Hence $\sqrt2$ is irrational.
+\end{proof}
+\paragraph{What to notice.} ``No common factor'' was set up at the start so there would be something to contradict. Plan the clash before you begin.
+
+\subsection*{Example 2 (level 2): infinitely many}
+\begin{problem}
+Prove that there are infinitely many primes.
+\end{problem}
+\begin{proof}
+Suppose, for contradiction, that there are finitely many primes. List them all: $p_1, p_2, \dots, p_k$.
+
+Let $N = p_1 p_2 \cdots p_k + 1$. Since $N > 1$, it has a prime factor $p$. The list contains every prime, so $p = p_i$ for some $i$. Then $p$ divides both $N$ and $p_1 p_2 \cdots p_k$, so $p$ divides their difference, which is $1$. No prime divides $1$.
+
+This is a contradiction. Hence there are infinitely many primes.
+\end{proof}
+\paragraph{What to notice.} ``Finitely many'' let us list everything, and then \emph{build} a new object from the list. Contradiction and construction work together. Example 4 uses the same plan.
+
+\subsection*{Example 3 (level 3.5): contradiction with parity}
+\begin{problem}
+Let $a$, $b$, $c$ be odd integers. Prove that $ax^2 + bx + c = 0$ has no rational solution.
+\end{problem}
+\begin{proof}
+Suppose, for contradiction, that $x = p/q$ is a solution, where $p$ and $q$ are integers with no common factor and $q \ne 0$. Multiplying the equation by $q^2$ gives
+\[ ap^2 + bpq + cq^2 = 0. \]
+Since $p$ and $q$ have no common factor, they are not both even. That leaves three cases. Recall that $a$, $b$, $c$ are odd.
+\begin{itemize}\setlength{\itemsep}{2pt}
+  \item $p$ odd, $q$ odd: the three terms are odd, odd, odd. Their sum is odd.
+  \item $p$ even, $q$ odd: the terms are even, even, odd. Their sum is odd.
+  \item $p$ odd, $q$ even: the terms are odd, even, even. Their sum is odd.
+\end{itemize}
+In every case the left side is odd, so it is not $0$. This is a contradiction. Hence there is no rational solution.
+\end{proof}
+\paragraph{What to notice.} The assumption gave us two integers to study. Parity then did the work. On recent Putnams, parity and remainders are the most common idea behind A1 and B1.
+
+\subsection*{Example 4 (level 7): Putnam 2006 A2}
+\begin{problem}
+Alice and Bob play a game in which they take turns removing stones from a heap that initially has $n$ stones. The number of stones removed at each turn must be one less than a prime number. The winner is the player who takes the last stone. Alice plays first. Prove that there are infinitely many $n$ such that Bob has a winning strategy.
+\end{problem}
+
+\paragraph{Before the proof.} Removing $m$ stones is allowed exactly when $m + 1$ is prime. So $1, 2, 4, 6, 10$ are allowed, and $3, 5, 7, 8, 9$ are not.
+
+Call a heap size \emph{losing} if the player about to move loses when both play well, and \emph{winning} otherwise. Two facts about such games:
+\begin{itemize}\setlength{\itemsep}{2pt}
+  \item A heap of $0$ is losing: the other player has just taken the last stone.
+  \item A heap is winning exactly when some allowed move leaves a losing heap for the opponent.
+\end{itemize}
+Bob has a winning strategy exactly when the starting heap $n$ is losing, since Alice moves first. So we must show there are infinitely many losing heap sizes.
+
+\begin{proof}
+Suppose, for contradiction, that there are finitely many losing heap sizes. There is at least one, namely $0$. Let $M$ be the largest.
+
+Let
+\[ n = (M+2)! + M + 1. \]
+Since $n > M$, the heap $n$ is not losing, so it is winning. So some allowed move takes $n$ to a losing heap $\ell$, where $0 \le \ell \le M$. That move removes $n - \ell$ stones, so $n - \ell + 1$ is prime.
+
+Let $k = M + 2 - \ell$. Then $2 \le k \le M + 2$, and
+\[ n - \ell + 1 = (M+2)! + k. \]
+Since $k \le M + 2$, $k$ divides $(M+2)!$. So $k$ divides $(M+2)! + k$. Also $k \ge 2$, and $k < (M+2)! + k$. So $n - \ell + 1$ has a factor strictly between $1$ and itself, and is not prime.
+
+This contradicts the fact that $n - \ell + 1$ is prime. Hence there are infinitely many losing heap sizes, and Bob has a winning strategy for each of them.
+\end{proof}
+
+\paragraph{What to notice.}
+\begin{itemize}\setlength{\itemsep}{2pt}
+  \item It is Example 2 again. ``Finitely many'' gives a largest one, $M$. Then we build a heap $n$ beyond it that cannot behave as it should.
+  \item The only outside fact is school-level: $(M+2)! + k$ is divisible by $k$ when $2 \le k \le M+2$. This gives a run of numbers with no primes.
+  \item The translation came first. ``Bob wins'' became ``$n$ is losing'', and ``allowed move'' became ``$m + 1$ is prime''. Only then was there something to contradict.
+\end{itemize}
+
+\section*{5. Common mistakes}
+\begin{itemize}\setlength{\itemsep}{2pt}
+  \item \textbf{Wrong opposite.} The opposite of ``all the same colour'' is ``two points have different colours'', not ``all different''.
+  \item \textbf{Never using the assumption.} If the assumption is not used, the proof is direct. Delete the ``suppose''.
+  \item \textbf{A vague clash.} Name the two facts that cannot both hold.
+  \item \textbf{Missing cases.} In Example 3, leaving out one of the three cases leaves a hole.
+\end{itemize}
+
+\newpage
+\section*{6. Your turn}
+Write full proofs. Use the four parts: open, name things, clash, close. There are no solutions here. Send your work and it will be graded.
+
+\setcounter{problem}{0}
+\begin{problem}[level 2]
+Prove that $\log_2 3$ is irrational.
+\end{problem}
+
+\begin{problem}[level 3.5]
+Let $n$ be odd, and let $a_1, a_2, \dots, a_n$ be the numbers $1, 2, \dots, n$ written in some order. Prove that
+\[ (a_1 - 1)(a_2 - 2) \cdots (a_n - n) \]
+is even.
+\end{problem}
+
+\begin{problem}[Putnam 1995 A1, level about 6.5]
+Let $S$ be a set of real numbers which is closed under multiplication (that is, if $a$ and $b$ are in $S$, then so is $ab$). Let $T$ and $U$ be disjoint subsets of $S$ whose union is $S$. Given that the product of any three (not necessarily distinct) elements of $T$ is in $T$ and that the product of any three elements of $U$ is in $U$, show that at least one of the two subsets $T$, $U$ is closed under multiplication.
+\end{problem}
+
+\begin{problem}[Putnam 2025 B1, level about 7]
+Suppose that each point in the plane is colored either red or green, subject to the following condition: For every three noncollinear points $A$, $B$, $C$ of the same color, the center of the circle passing through $A$, $B$ and $C$ is also this color. Prove that all points of the plane are the same color.
+\end{problem}
+
+Problem 4 is one you have met before. Try to write it cold, as a complete proof.
+
+\vfill
+\paragraph{Answers to ``Check yourself''.}
+(a) Some prime is even. \quad
+(b) Neither $T$ nor $U$ is closed under multiplication. \quad
+(c) $n^2$ is even and $n$ is odd. \quad
+(d) There are two points of different colours.
+\end{document}
