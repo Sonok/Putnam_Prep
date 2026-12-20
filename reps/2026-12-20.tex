@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\usepackage{../putnamprep}
+\begin{document}
+\sessiontitle{Reps: 20 December 2026}{Contradiction lesson, sections 1 to 3 \quad$\cdot$\quad three worked examples}
+
+\section*{What was done}
+About an hour on the contradiction lesson (\texttt{techniques/03\_contradiction/lesson.pdf}): the method, stating the opposite, and written proofs of worked examples 1 to 3. The model proofs were available, so the scores are for the write-up only. Nothing here counts as solved alone.
+\begin{center}
+\begin{tabular}{llll}
+Item & What & Level & Result \\ \hline
+Checks (a) to (d) & State the opposite & 1 & 4 of 4 right; (d) on the second try \\
+Example 1 & $\sqrt2$ is irrational & 1 & Write-up $9/10$ \\
+Example 2 & Infinitely many primes & 2 & Write-up $7/10$ \\
+Example 3 & Odd coefficients, no rational root & 3.5 & Write-up $8/10$
+\end{tabular}
+\end{center}
+
+\paragraph{Level for the day.} No level set. These were worked examples, not problems solved cold.
+
+\paragraph{What went wrong, plainly.}
+\begin{itemize}
+  \item ``At least one of $T$, $U$'' was not read as ``$T$ or $U$'' at first.
+  \item Check (d): the first answer, ``at least two or more colours'', was loose. The second, ``there are two points of different colours'', is right.
+  \item Example 2: no reason given for $p_i \nmid K$, which is the idea of the proof. The clash was left unstated.
+  \item Example 3: the opening sentence left out ``$= 0$''. It did not say why $p$ and $q$ cannot both be even, or where ``$a$, $b$, $c$ odd'' is used.
+\end{itemize}
+
+\paragraph{What to keep.} When a reason takes five words, write it. Always write the step the problem turns on, and the clash.
+
+\section*{Example 2, with the two missing lines}
+\begin{problem}
+Prove that there are infinitely many primes.
+\end{problem}
+\begin{proof}
+Suppose, for contradiction, that there are finitely many primes $p_1, p_2, \dots, p_n$. Let $K = p_1 p_2 \cdots p_n + 1$. Then $p_i \nmid K$ for every $i$, since $K$ leaves remainder $1$ when divided by $p_i$. So $K > 1$ has no prime divisor other than itself, which means $K$ is prime. So $K$ is a prime not on the list. This contradicts the list containing every prime. Hence there are infinitely many primes.
+\end{proof}
+Inside the assumption, ``$K$ is prime'' is a valid step. It is not a fact about real products of primes: $2 \cdot 3 \cdot 5 \cdot 7 \cdot 11 \cdot 13 + 1 = 59 \cdot 509$.
+
+\section*{Example 3, in two cases}
+The lesson uses three cases. This version merges two of them.
+\begin{problem}
+Let $a$, $b$, $c$ be odd integers. Prove that $ax^2 + bx + c = 0$ has no rational solution.
+\end{problem}
+\begin{proof}
+Suppose, for contradiction, that there is a rational solution $x = p/q$, where $p$ and $q$ are coprime integers and $q \ne 0$. Then $a(p/q)^2 + b(p/q) + c = 0$, so
+\[ ap^2 + bpq + cq^2 = 0. \]
+Since $p$ and $q$ are coprime, they are not both even. So either both are odd, or exactly one is even.
+
+\emph{Case 1: $p$ and $q$ are both odd.} Since $a$, $b$, $c$ are odd, the terms $ap^2$, $bpq$, $cq^2$ are all odd. So their sum is odd, and is not $0$.
+
+\emph{Case 2: exactly one of $p$, $q$ is even.} Then $bpq$ is even. Of $ap^2$ and $cq^2$, one is even and the other is odd, since $a$ and $c$ are odd. So two terms are even and one is odd. Their sum is odd, and is not $0$.
+
+Both cases contradict $ap^2 + bpq + cq^2 = 0$. Hence there is no rational solution.
+\end{proof}
+
+\section*{Still open in the lesson}
+Example 4 (Putnam 2006 A2) and the four problems of section 6.
+\end{document}
