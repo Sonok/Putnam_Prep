@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\usepackage{../putnamprep}
+\begin{document}
+\sessiontitle{Reps: 28 December 2026}{Contradiction lesson, example 4 \quad$\cdot$\quad Putnam 2006 A2}
+
+\section*{What was done}
+One problem, attempted from the statement alone, without the lesson's set-up or proof.
+
+\begin{problem}[Putnam 2006 A2, level about 7]
+Alice and Bob play a game in which they take turns removing stones from a heap that initially has $n$ stones. The number of stones removed at each turn must be one less than a prime number. The winner is the player who takes the last stone. Alice plays first. Prove that there are infinitely many $n$ such that Bob has a winning strategy.
+\end{problem}
+
+\paragraph{Result.} Not solved, $2/10$. It is a worked example in the lesson, so it does not set a level.
+
+\paragraph{Found alone.}
+\begin{itemize}
+  \item Small cases by hand: $n = 3$ and $n = 8$ are wins for Bob.
+  \item The contradiction set-up: suppose the set $B$ of heaps where Bob wins is finite, with largest element $M$.
+  \item The target: find $n \notin B$ such that no prime $p \le n$ has $n - (p - 1) \in B$.
+\end{itemize}
+
+\paragraph{What went wrong, plainly.}
+\begin{itemize}
+  \item The construction of $n$ was not found. This is the heart of the problem.
+  \item ``All'' and ``at least one'' were mixed up. If even one $n - b + 1$ is prime, Alice has a winning move. The contradiction needs every $n - b + 1$ to be non-prime at once, for a single $n > M$. This was fixed only after it was pointed out.
+  \item Alice taking the whole heap, when $n + 1$ is prime, was set aside. Counting $0$ as a member of $B$ covers it.
+  \item A slip in the small cases: from $8$, removing $1, 2, 4, 6$ leaves $7, 6, 4, 2$, not $7, 5, 4, 2$.
+\end{itemize}
+
+\paragraph{Still to do.} Read the model proof in \texttt{techniques/03\_contradiction/lesson.pdf}, then rewrite the whole proof from memory. The construction is left out of this log on purpose.
+
+\section*{Still open in the lesson}
+The four problems of section 6.
+\end{document}
